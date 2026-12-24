@@ -28,3 +28,23 @@
     <tr><td>M</td><td>171–180</td></tr><tr><td>L</td><td>181–185</td></tr><tr><td>XL</td><td>186–195</td></tr></table></section>
 <section id="delivery"><h2>Доставка и оплата</h2><p>Доставка по всей России — 250 ₽.</p><p>От 3000 ₽ доставка бесплатная.</p><p>Оплата при получении.</p><a class="button" href="#home">На главную</a></section>
 <footer>© 2026 GH</footer>
+<style>
+    body { margin: 0; font-family: Arial; background: #f7f8ff; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; }
+    a { color: black; text-decoration: none; margin: 10px; }
+    section { min-height: 100vh; padding: 5%; box-sizing: border-box; align-content: center; }
+    .main, .about { display: flex; align-items: center; gap: 40px; background: #e6e8f5; }
+    img { width: 100%; border-radius: 15px; } .main img, .about img { width: 50%; }
+    h1 { font-size: 50px; } h2 { font-size: 35px; } p { font-size: 18px; }
+    .button { display: inline-block; background: black; color: white; padding: 15px 25px; border-radius: 8px; }
+    .products { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .products img { height: 300px; object-fit: cover; }
+    .about, footer { background: black; color: white; }
+    table { width: 100%; border-collapse: collapse; }
+    td, th { border: 1px solid gray; padding: 15px; }
+    table, footer, #delivery { text-align: center; } footer { padding: 25px; }
+    max-width: 700px {
+        header, .main, .about { flex-direction: column; }
+        .main img, .about img { width: 100%; } .products { grid-template-columns: 1fr 1fr; }
+        h1 { font-size: 35px; } }
+</style>
